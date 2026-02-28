@@ -1,0 +1,31 @@
+Get http://localhost:4004/odata/v4/librarysrv/
+
+###
+Get http://localhost:4004/odata/v4/librarysrv/Booksset
+
+###
+Post  http://localhost:4004/odata/v4/librarysrv/Booksset
+Content-Type: application/json
+
+{
+  "title": "The Lean Startup",
+  "author": "Eric Ries",
+  "price": 44.00,
+  "publishedDate": "2011-09-13T00:00:00",
+  "digitalCopy": false
+}
+
+###
+PUT  http://localhost:4004/odata/v4/librarysrv/Booksset(98fcbc0f-ee1a-4fa8-bc7c-4435b22328e7)
+Content-Type: application/json
+
+{
+  "title": "The Lean Startup",
+  "author": "Eric Ries",
+  "price": 10.00,
+  "publishedDate": "2011-09-13T00:00:00",
+  "digitalCopy": false
+}
+
+###
+DELETE http://localhost:4004/odata/v4/librarysrv/Booksset(44444444-4444-4444-4444-444444444444)
